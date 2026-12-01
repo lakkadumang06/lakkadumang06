@@ -40,7 +40,7 @@ I build end to end: database design and secure APIs, React/Next.js interfaces, L
 
 ---
 
-## 🤖 Open-source AI projects
+## 🤖 Open-source AI & data projects
 
 <table>
   <tr>
@@ -75,6 +75,24 @@ I build end to end: database design and secure APIs, React/Next.js interfaces, L
       <a href="https://documind-web-zcgz.onrender.com">▶️ Live demo</a> · <a href="https://github.com/lakkadumang06/DocuMind-RAG">📂 Code</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/lakkadumang06/heatpump-forecast">🔥 Heat Pump Fleet: monitoring & day-ahead forecast</a> <sub>new</sub></h3>
+      Monitoring and forecasting for air-source heat pumps in multi-family houses, built on real hourly weather (Düsseldorf, Open-Meteo). Each plant learns its own normal for COP, flow temperature and compressor starts, flags sustained deviations and explains the likely cause.
+      <br /><br />
+      <b>Results:</b> 4 / 4 injected faults found with 0 false alarms · day-ahead load forecast at <b>13.7 % hourly nMAE</b> vs. 43.2 % for "same hour last week"
+      <br /><br />
+      <b>Highlights:</b> gradient boosting with no look-ahead · strict time split · 3 baselines · Streamlit dashboard · 11 tests · CI
+      <br /><br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <img src="https://img.shields.io/badge/Time%20series-6C63FF?style=flat-square" />
+      <br /><br />
+      <a href="https://github.com/lakkadumang06/heatpump-forecast">📂 Code</a>
+    </td>
+  </tr>
 </table>
 
 <sub>Demos run on Render's free tier, so the first request after idle time can take up to a minute.</sub>
@@ -95,7 +113,7 @@ I build end to end: database design and secure APIs, React/Next.js interfaces, L
 
 <sub>Further client projects: AI platforms Goalice AI, Addlly, Pixtura · e-commerce Rozdana, A2 Origins.</sub>
 
-> Most client projects live in private repositories. ERP-Agent and DocuMind are public so you can read the code, and I'm happy to walk through architecture in an interview.
+> Most client projects live in private repositories. ERP-Agent, DocuMind and Heat Pump Fleet are public so you can read the code, and I'm happy to walk through architecture in an interview.
 
 ---
 
@@ -155,6 +173,7 @@ I build end to end: database design and secure APIs, React/Next.js interfaces, L
 | Area | Skills |
 |---|---|
 | **AI & LLM** | Claude API · OpenAI API · Gemini · LLaMA · Groq · LangChain · LangGraph · Agentic workflows & tool calling · RAG & vector search · Structured outputs · MCP · LLM evals · Prompt engineering · PyTorch · TensorFlow · scikit-learn · Pandas & NumPy |
+| **Data & forecasting** | Time-series forecasting · Anomaly detection · Gradient boosting · Streamlit dashboards · Open-Meteo weather data |
 | **Frontend** | React · Next.js · TypeScript · JavaScript · Angular · Redux Toolkit · Tailwind CSS · Responsive UI from Figma |
 | **Backend** | Node.js · Express · NestJS · Python · FastAPI · REST API design · Auth & RBAC · Stripe |
 | **Business systems** | ERP & CRM development · Shopify & Amazon SP-API · Logistics APIs · GST invoicing · Process analysis · Requirements engineering · SAP BTP, Fiori/UI5, Joule Studio (learning) |
@@ -170,6 +189,7 @@ I build end to end: database design and secure APIs, React/Next.js interfaces, L
 - 🧾 Improving **[ERP-Agent](https://github.com/lakkadumang06/ERP_Agent)**: next up RAG over the product catalogue and PostgreSQL
 - 🏢 Learning **SAP (BTP, Fiori/UI5, Joule Studio)** through HFU's own SAP system
 - 📚 Building **[DocuMind](https://github.com/lakkadumang06/DocuMind-RAG)**: hybrid retrieval, evaluation set and Docker Compose
+- 🔥 Extending **[heatpump-forecast](https://github.com/lakkadumang06/heatpump-forecast)**: probabilistic (quantile) forecasts and price-aware hot-water scheduling
 - 🇩🇪 Improving my German beyond B1
 
 ---
